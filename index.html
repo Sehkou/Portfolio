@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Clément Persyn — Gameplay Programming (Portfolio)</title>
-  <meta name="description" content="Portfolio statique — Étudiant en jeu vidéo (Unity/C#) — Gameplay Programming, game feel, architecture & collaboration." />
+  <meta name="description" content="Portfolio de Clément Persyn, étudiant en Gameplay Programming à ISART Digital (Unity / C#) : projets, expérience et compétences." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link id="dynamicFontsLink" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link id="dynamicFontsLink" href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
   <meta name="theme-color" content="#f4f7fb" />
@@ -22,13 +22,13 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand">
-        <div class="brand-mark" aria-hidden="true"></div>
-        <div class="brand-text">
-          <div class="brand-name">Clément Persyn</div>
-          <div class="brand-role">Gameplay Programmer — Unity / C#</div>
-        </div>
-      </div>
+      <a class="brand" href="#main" aria-label="Clément Persyn — retour en haut de page">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <span class="brand-text">
+          <span class="brand-name">Clément Persyn</span>
+          <span class="brand-role">Gameplay Programmer — Unity / C#</span>
+        </span>
+      </a>
 
       <nav class="nav" aria-label="Navigation principale">
         <a href="#projets">Projets</a>
@@ -59,10 +59,8 @@
         <div class="hero-left">
           <p class="kicker">Étudiant en jeu vidéo — En apprentissage à ISART Digital (Game Design &amp; Programming)</p>
 
-          <h1>
-            Clément Persyn
-            <span class="h1-sub">Gameplay Programming</span>
-          </h1>
+          <h1>Clément Persyn</h1>
+          <p class="h1-sub">Gameplay Programming</p>
 
           <p class="lead">
             À la recherche d’opportunités en Gameplay Programming
@@ -71,46 +69,11 @@
             technique et collaboration pluridisciplinaire.
           </p>
 
-          <div class="hero-links" aria-label="Liens rapides">
-            <a class="chip" href="#projets">Projets</a>
-            <a class="chip" href="#experience">Expérience &amp; Parcours</a>
-            <a class="chip" href="#competences">Compétences</a>
-            <a class="chip" href="#contact">Contact</a>
-
-            <a class="chip" href="https://github.com/" data-link="github" target="_blank" rel="noreferrer noopener">GitHub</a>
-            <a class="chip" href="https://itch.io/" data-link="itch" target="_blank" rel="noreferrer noopener">Itch.io</a>
-            <a class="chip" href="https://www.linkedin.com/" data-link="linkedin" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+          <div class="hero-links">
+            <a class="chip chip-primary" href="#projets">Voir les projets</a>
             <a class="chip" href="./CV/CV_Clement_Persyn.pdf" data-link="cv" target="_blank" rel="noopener">CV (PDF)</a>
           </div>
         </div>
-
-        <aside class="hero-right" aria-label="Coordonnées">
-          <div class="card card-light">
-            <h2 class="card-title">Coordonnées</h2>
-            <ul class="meta-list">
-              <li>
-                <span class="meta-label">Email</span>
-                <a class="meta-value" href="mailto:prsn.clem@gmail.com">prsn.clem@gmail.com</a>
-              </li>
-              <li>
-                <span class="meta-label">Téléphone</span>
-                <a class="meta-value" href="tel:+33766123107">07 66 12 31 07</a>
-              </li>
-              <li>
-                <span class="meta-label">Localisation</span>
-                <span class="meta-value">91210 Draveil</span>
-              </li>
-              <li>
-                <span class="meta-label">Statut</span>
-                <span class="meta-value">Apprentissage (2025–2029)</span>
-              </li>
-              <li>
-                <span class="meta-label">Cible</span>
-                <span class="meta-value">Gameplay Programming</span>
-              </li>
-            </ul>
-          </div>
-        </aside>
       </div>
     </section>
 
@@ -384,57 +347,50 @@
         </div>
 
         <div class="competence-grid">
-          <div class="card">
-            <h3 class="card-title">Gameplay &amp; Moteurs</h3>
+          <div class="card card-wide">
+            <h3 class="card-title">Utilisé dans mes projets</h3>
             <div class="badge-row">
-              <span class="badge">Unity • C#</span>
-              <span class="badge">Unreal Engine</span>
-              <span class="badge">Godot</span>
-              <span class="badge">Java</span>
+              <span class="badge badge-strong">Unity • C#</span>
+              <span class="badge badge-strong">Java</span>
               <span class="badge">Physique &amp; Contrôleurs</span>
               <span class="badge">Game Feel &amp; Juiciness</span>
               <span class="badge">Synchronisation &amp; Rythme</span>
-              <span class="badge">Prototypage rapide</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3 class="card-title">Architecture &amp; Conception</h3>
-            <div class="badge-row">
-              <span class="badge">POO &amp; Design Patterns</span>
               <span class="badge">ScriptableObjects</span>
-              <span class="badge">State Machines (FSM)</span>
-              <span class="badge">Systèmes modulaires</span>
               <span class="badge">Reverse engineering</span>
               <span class="badge">Level design &amp; Pacing</span>
-              <span class="badge">Optimisation &amp; Profiling</span>
+              <span class="badge">Prototypage rapide</span>
+              <span class="badge">Intégration UI &amp; HUD</span>
+              <span class="badge">Git / GitHub / Fork</span>
             </div>
           </div>
 
           <div class="card">
-            <h3 class="card-title">Pipeline &amp; Outils</h3>
+            <h3 class="card-title">Autres outils &amp; notions</h3>
             <div class="badge-row">
-              <span class="badge">Git / GitHub / Fork</span>
-              <span class="badge">Intégration UI &amp; HUD</span>
-              <span class="badge">Intégration audio (FMOD / Unity Audio)</span>
+              <span class="badge">Unreal Engine</span>
+              <span class="badge">Godot</span>
+              <span class="badge">POO &amp; Design Patterns</span>
+              <span class="badge">State Machines (FSM)</span>
+              <span class="badge">Systèmes modulaires</span>
+              <span class="badge">Optimisation &amp; Profiling</span>
               <span class="badge">Animations &amp; State Trees</span>
+              <span class="badge">Intégration audio (FMOD / Unity Audio)</span>
               <span class="badge">Python</span>
               <span class="badge">MySQL</span>
             </div>
           </div>
 
           <div class="card">
-            <h3 class="card-title">Collaboration &amp; Langues</h3>
+            <h3 class="card-title">Méthodes &amp; collaboration</h3>
             <div class="badge-row">
               <span class="badge">Coordination pluridisciplinaire (Tech / Art / Design / Sound)</span>
               <span class="badge">Méthodologie Agile / Scrum</span>
               <span class="badge">Immersion &amp; Game Mastering</span>
-              <span class="badge">Français (Natif)</span>
-              <span class="badge">Anglais (B2 — Professionnel &amp; Technique)</span>
-              <span class="badge">Chinois (A2)</span>
             </div>
           </div>
         </div>
+
+        <p class="languages"><strong>Langues :</strong> Français (natif) · Anglais (B2, professionnel &amp; technique) · Chinois (A2)</p>
       </div>
     </section>
 
@@ -469,36 +425,33 @@
             <h3 class="card-title">Liens</h3>
             <div class="link-list">
               <a class="link-item" href="https://github.com/" data-link="github" target="_blank" rel="noreferrer noopener">
-                <span class="link-dot" aria-hidden="true"></span> GitHub
+                GitHub
               </a>
               <a class="link-item" href="https://itch.io/" data-link="itch" target="_blank" rel="noreferrer noopener">
-                <span class="link-dot" aria-hidden="true"></span> Itch.io
+                Itch.io
               </a>
               <a class="link-item" href="https://www.linkedin.com/" data-link="linkedin" target="_blank" rel="noreferrer noopener">
-                <span class="link-dot" aria-hidden="true"></span> LinkedIn
+                LinkedIn
               </a>
               <a class="link-item" href="./CV/CV_Clement_Persyn.pdf" data-link="cv" target="_blank" rel="noopener">
-                <span class="link-dot" aria-hidden="true"></span> CV (PDF)
+                CV (PDF)
               </a>
             </div>
           </div>
         </div>
 
-        <div class="footer-note">
-          <p>© <span id="year"></span> Clément Persyn — Portfolio statique prêt pour GitHub Pages.</p>
-        </div>
       </div>
     </section>
   </main>
 
   <!-- MODALES -->
   <div class="modal-root" aria-hidden="true" data-modal-root>
-    <div class="modal-backdrop js-close-modal" tabindex="-1" aria-hidden="true"></div>
+    <div class="modal-backdrop js-close-modal" aria-hidden="true"></div>
 
-    <div class="modal" role="dialog" aria-modal="true" aria-label="Détails du projet">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
       <div class="modal-head">
         <div class="modal-title-wrap">
-          <h3 class="modal-title" data-modal-title>Projet</h3>
+          <h3 class="modal-title" id="modalTitle" data-modal-title>Projet</h3>
           <p class="modal-sub" data-modal-sub>—</p>
         </div>
         <button class="icon-btn js-close-modal" type="button" aria-label="Fermer">✕</button>
@@ -514,10 +467,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-left">      </div>
+      <p class="footer-left">© <span id="year"></span> Clément Persyn</p>
       <div class="footer-right">
-        <a class="footer-link" href="#main">Haut de page</a>
-        <a class="footer-link" href="#contact">Contact</a>
+        <a class="footer-link" href="#main">Haut de page ↑</a>
       </div>
     </div>
   </footer>
@@ -833,9 +785,16 @@
     const modalSub = modalRoot?.querySelector('[data-modal-sub]');
     const modalBody = modalRoot?.querySelector('[data-modal-body]');
 
-    function openModal(modalId) {
+    let lastFocused = null;
+    const isModalOpen = () => modalRoot?.getAttribute('aria-hidden') === 'false';
+    const focusableIn = (el) => Array.from(el.querySelectorAll(
+      'a[href]:not([hidden]), button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+    )).filter(n => n.offsetParent !== null);
+
+    function openModal(modalId, opener) {
       const src = document.getElementById(modalId);
       if (!src) return;
+      lastFocused = opener || document.activeElement;
 
       const data = src.dataset;
       const projectId = data.project;
@@ -871,10 +830,14 @@
 
       modalRoot.setAttribute('aria-hidden', 'false');
       document.body.classList.add('modal-open');
+      document.querySelector('main')?.setAttribute('inert', '');
+      modalRoot.querySelector('.icon-btn')?.focus();
     }
 
     function closeModal() {
+      if (!isModalOpen()) return;
       modalRoot.setAttribute('aria-hidden', 'true');
+      document.querySelector('main')?.removeAttribute('inert');
       document.body.classList.remove('modal-open');
       if (modalBody) modalBody.innerHTML = '';
 
@@ -885,17 +848,29 @@
         modalEl.style.removeProperty('--modal-accent');
         modalEl.style.removeProperty('--modal-border');
       }
+
+      if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+      lastFocused = null;
     }
 
     document.querySelectorAll('.js-open-modal').forEach(btn => {
-      btn.addEventListener('click', () => openModal(btn.dataset.modal));
+      btn.addEventListener('click', () => openModal(btn.dataset.modal, btn));
     });
 
     closeButtons?.forEach(b => b.addEventListener('click', closeModal));
-    backdrop?.addEventListener('click', closeModal);
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeModal();
+      if (!isModalOpen()) return;
+      if (e.key === 'Escape') { closeModal(); return; }
+      if (e.key === 'Tab' && modalEl) {
+        // Garde le focus à l'intérieur de la fenêtre
+        const items = focusableIn(modalEl);
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        else if (!modalEl.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+      }
     });
   </script>
 </body>

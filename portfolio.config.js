@@ -8,8 +8,8 @@ window.PORTFOLIO_CONFIG = {
   themeAccentDark: "#309958",
 
   typography: {
-    googleFontsUrl: "https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Fresca&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap",
-    fontBody: "'Lato', 'Fresca', system-ui, -apple-system, sans-serif",
+    googleFontsUrl: "https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Lato:wght@400;700;900&display=swap",
+    fontBody: "'Lato', system-ui, -apple-system, sans-serif",
     fontHeading: "'DynaPuff', 'Lato', system-ui, sans-serif"
   },
 
